@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="10" height="12" tilewidth="256" tileheight="128" infinite="0" nextlayerid="7" nextobjectid="156">
+ <editorsettings>
+  <export target="104.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="256" tileheight="128" tilecount="1" columns="1">
+  <image source="block.png" width="256" height="128"/>
+ </tileset>
+ <layer id="1" name="Bg" width="10" height="12">
+  <data encoding="csv">
+1,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="2" name="Navmesh">
+  <object id="57" x="631.516" y="820.028">
+   <polygon points="1425.39,-344.164 1244.65,-350.33 1289.15,-387.126 1409.41,-385.41 1430.05,-364.386 1679.68,-361.028 1730.36,-405.025 1826.22,-399.356 1823.08,-340.351 1661.15,-342.34 1712.98,-131.397 1807.48,-129.121 1797.81,-9.903 1634.48,95.201 1293.72,74.1 1260.92,137.458 1197.86,142.418 1133.6,151.081 856.544,153.962 832.063,61.0745 488.529,48.0258 279.284,83.4499 206.286,105.583 104.052,171.753 15.3771,260.749 -10.4779,353.207 43.5469,424.131 136.651,427.869 139.84,525.16 21.643,525.553 -148.889,691.653 -615.882,701.654 -617.867,185.657 -297.839,13.6636 -378.781,-78.324 -194.666,-167.3 -21.4355,-78.2505 203.486,-156.054 241.351,-318.248 341.216,-344.442 482.28,-278.164 402.407,-202.274 396.535,-105.717 686.662,-102.494 709.25,-175.715 937.171,-172.935 956.209,-101.695 1312.58,-95.7887"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="ObjectPos">
+  <object id="99" x="2048" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\15.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="61" x="1536" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\14.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="62" x="1024" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\13.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="63" x="512" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\12.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="64" x="0" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\11.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="98" x="2048" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\10.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="65" x="1536" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\09.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="66" x="1024" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\08.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="6" x="512" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="50" x="0" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\06.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="97" x="2048" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\05.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="51" x="1536" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\04.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="52" x="1024" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\03.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="53" x="512" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\02.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="54" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\01.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="127" name="npc5" x="716" y="656">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_npc\ui_xc_npc5.atlas"/>
+    <property name="Build" value="HotSpringTaskView"/>
+    <property name="JobName" value="HotSpring_NpcJob5"/>
+    <property name="Label" value="stand"/>
+    <property name="TitleName" value="HotSpring_NpcName5"/>
+    <property name="TitlePos" value="-70,-230"/>
+    <property name="TouchAction" value="cry"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_npc\ui_xc_npc5.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="130" name="sky_18_order" x="836" y="940">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\18.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="131" name="sky_19_order" x="1930" y="977">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\19.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="132" name="sky_20" x="0" y="1105">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\20.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="133" name="sky_21" x="335" y="1412">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\21.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="134" name="sky_22" x="539" y="1314">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\22.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="135" name="sky_23" x="1049" y="1388">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\23.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="136" name="sky_24" x="1561" y="1392">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\24.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="137" name="sky_25" x="2033" y="1111">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\25.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="138" name="sky_26_order" x="799" y="1076">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\4\26.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="146" name="skyeffect2_back" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect2.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="145" name="skyeffect3_back" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect3.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="141" name="skyeffect4" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect4.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="110" name="skyeffect5" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Bg"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect5.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="142" name="skyeffect6_back" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect6.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="143" name="skyeffect7_back" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect7.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="147" name="skyeffect14" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect14.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="149" name="skyeffect15" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect14.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="150" name="skyeffect16" x="16" y="1552">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_effect\effecta.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_effect\effect16.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="155" name="qiuqian" x="2185" y="450">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_xc_jiaju\jiaju.atlas"/>
+    <property name="Build" value="HotSpringTaskView"/>
+    <property name="JobName" value="HotSpring_NpcQiuqian"/>
+    <property name="Label" value="stand"/>
+    <property name="TitleName" value="HotSpring_qiuqian"/>
+    <property name="TitlePos" value="-70,-230"/>
+    <property name="TouchAction" value="cry"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_xc_jiaju\jiaju1.skel"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="6" name="Sky" width="10" height="12">
+  <data encoding="csv">
+1,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+</map>

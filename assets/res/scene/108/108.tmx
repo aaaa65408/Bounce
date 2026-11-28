@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="6" height="8" tilewidth="256" tileheight="128" infinite="0" nextlayerid="6" nextobjectid="32">
+ <editorsettings>
+  <export target="108_1.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="256" tileheight="128" tilecount="1" columns="1">
+  <image source="block.png" width="256" height="128"/>
+ </tileset>
+ <layer id="4" name="Bg" width="6" height="8">
+  <data encoding="csv">
+1,1,1,1,1,1,
+1,1,1,1,1,1,
+1,1,1,1,1,1,
+1,1,1,1,1,1,
+1,1,1,1,1,1,
+1,1,1,1,1,1,
+1,1,1,1,1,1,
+1,1,1,1,1,1
+</data>
+ </layer>
+ <objectgroup id="2" name="Navmesh">
+  <object id="9" x="282.848" y="157.359">
+   <polygon points="0,0 -130,100 -186,168 -132,246 -146,326 -116,370 -122,404 -208,418 -260,444 -258,506 -220,510 -170,564 -142,616 -124,678 -80,646 -58,662 -20,712 20,812 90,726 114,734 140,758 180,870 356,860 438,786 476,806 528,868 608,856 628,806 660,838 716,850 762,790 812,778 840,792 874,852 914,844 1000,682 1036,686 1066,746 1086,782 1124,742 1154,644 1216,574 1210,516 1150,490 1126,438 1186,314 1230,252 1194,220 1158,226 1096,206 1144,138 1032,126 990,104 976,76 914,70 896,22 826,16 794,-4 768,-28 748,-56 726,-78 694,-68 662,-76 608,-78 572,-104 502,-82 444,-84 416,-48 344,-20 286,-14 246,-38 160,-84"/>
+  </object>
+  <object id="10" x="565.696" y="579.639">
+   <polygon points="-18,-12 21.8864,49.8621 342.669,59.7485 348.645,-41.8377 294.799,-81.6673 121.505,-69.716"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="ObjectPos">
+  <object id="1" x="1024" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\108\6.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2" x="512" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\108\5.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="3" x="0" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\108\4.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="4" x="1024" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\108\3.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="5" x="512" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\108\2.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="6" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\108\1.png"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="1" name="Sky" width="6" height="8">
+  <data encoding="csv">
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0
+</data>
+ </layer>
+</map>

@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="8" height="12" tilewidth="256" tileheight="128" infinite="0" nextlayerid="14" nextobjectid="50">
+ <editorsettings>
+  <export target="1000.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="256" tileheight="128" tilecount="1" columns="1">
+  <image source="block.png" trans="ffffff" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="2" name="Sky" tilewidth="256" tileheight="128" tilecount="8" columns="2">
+  <image source="12.png" width="512" height="512"/>
+ </tileset>
+ <layer id="4" name="Bg" width="8" height="12">
+  <data encoding="csv">
+0,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <objectgroup id="3" name="Navmesh">
+  <object id="1" x="582" y="1472">
+   <polygon points="-24,42 -346,40 -342,-70 -572,-428 -574,-856 -338,-856 -278,-1078 75,-1220 298,-1103 632,-1256 826,-1180 994,-1012 1042.64,-1077.23 990.905,-1108.89 1033.21,-1132.26 1357.54,-972.311 1310.89,-937.318 1235.36,-967.527 1198.32,-910.545 1450,-800 1468,-294 1230,-126 1005.33,-33.3333 947.146,-11.7708 871,-49.6667 770,-82.6667 712.833,-42.1667 675.667,-0.333333 634.667,54 294,52"/>
+  </object>
+  <object id="43" x="881.818" y="784.848">
+   <polygon points="0,0 109.091,81.8182 260.606,69.697 327.273,-24.2424 215.152,-87.8788 60.6061,-78.7879"/>
+  </object>
+  <object id="48" x="700" y="1168">
+   <polygon points="-36,-22.6667 -36.6667,131.333 164,130 162,-17.3333"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="2" name="ObjectPos">
+  <object id="3" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\01.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="4" x="512" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\02.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="5" x="1024" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\03.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="6" x="1536" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\04.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="7" x="0" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\05.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="8" x="512" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\06.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="9" x="1024" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="10" x="1536" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\08.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="11" x="0" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\09.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="12" x="512" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\10.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="13" x="1024" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\11.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="14" x="1536" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\12.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="17" name="img_24" x="250" y="590">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="1,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\24.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="18" name="img_14" x="0" y="1536">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\14.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="20" name="img_24" x="220" y="1600">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\24.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="21" name="img_13" x="1595" y="1536">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\13.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="44" name="img_26_down" x="2078" y="1606">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="Layer" value="Sky"/>
+    <property name="ScaleX" value="-1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\26.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="32" name="img_18" x="0" y="575">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\18.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="33" name="img_20" x="380" y="310">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="1,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\20.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="35" name="img_22_left" x="380" y="290">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\22.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="36" name="img_22_right" x="635" y="173">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\22.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="34" name="img_26" x="490" y="330">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="1,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\26.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="38" name="img_25" x="850" y="200">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\25.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="39" name="img_15" x="920" y="270">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\15.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="42" name="img_27" x="1500" y="170">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="1,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\27.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="40" name="img_17" x="1150" y="230">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\17.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="41" name="img_19" x="780" y="230">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\19.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="45" name="img_25_down_right" x="1180" y="1630">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\25.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="46" name="img_25_down_left" x="830" y="1750">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\25.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="49" name="img_16" x="695" y="1275">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\1000\16.png"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="5" name="Sky" width="8" height="12">
+  <data encoding="csv">
+1,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,9
+</data>
+ </layer>
+</map>

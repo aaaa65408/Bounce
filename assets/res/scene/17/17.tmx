@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="23" height="23" tilewidth="256" tileheight="128" infinite="0" nextlayerid="22" nextobjectid="156">
+ <editorsettings>
+  <export target="17.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="256" tileheight="128" tilecount="1" columns="1">
+  <image source="block.png" trans="ffffff" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="2" name="01" tilewidth="256" tileheight="128" tilecount="128" columns="8">
+  <image source="01.png" width="2048" height="2048"/>
+ </tileset>
+ <tileset firstgid="130" name="02" tilewidth="256" tileheight="128" tilecount="128" columns="8">
+  <image source="02.png" width="2048" height="2048"/>
+ </tileset>
+ <tileset firstgid="258" name="03" tilewidth="256" tileheight="128" tilecount="112" columns="7">
+  <image source="03.png" width="1904" height="2048"/>
+ </tileset>
+ <tileset firstgid="370" name="04" tilewidth="256" tileheight="128" tilecount="56" columns="8">
+  <image source="04.png" width="2048" height="952"/>
+ </tileset>
+ <tileset firstgid="426" name="05" tilewidth="256" tileheight="128" tilecount="56" columns="8">
+  <image source="05.png" width="2048" height="952"/>
+ </tileset>
+ <tileset firstgid="482" name="06" tilewidth="256" tileheight="128" tilecount="49" columns="7">
+  <image source="06.png" width="1904" height="953"/>
+ </tileset>
+ <layer id="1" name="Bg" width="23" height="23">
+  <data encoding="csv">
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="3" name="Navmesh">
+  <object id="123" x="178" y="644">
+   <polygon points="102,24 138,-92 236,-218 326,-306 486,-412 592,-478 778,-494 1384,-492 1400,-270 1548.67,-62.667 1610,100.667 1778,129.333 2134,-99.333 2290.67,-264.667 2370,-384 2604,-500 2850,-538 3004,-494 3084,-470 3360,-416 3508,-324 3472,-140 3566,-102 3862,82 4198,16 4313.5,-150.5 4047,-335 4164,-458 4428,-578 4602,-534 4720,-538 4922,-474 5108.5,-468 5257,-466 5248,-282 5410.55,-190.121 5267,-42 5512,178 5538,452 5398,612 5376,710 5526,774 5504.75,902.75 5361.5,891.5 5116.5,1202.5 5198.8,1235.85 5261.1,1309.19 5269.71,1431.88 5191.31,1692.23 5197.11,1786.41 5248.91,1814.58 5382.79,1960.3 5321.33,2072 5128.42,2136.85 4907.88,2165.45 4852,2122 4426.91,1972.97 4196.73,2149.39 3952,2156 3054,2114 3242.67,1932.67 3020,1707.33 2860,1648 2658,1818 2336,1670 2380,1572 2126,1576 1766,1602 1532,1762 1702,1880 1612,2082 1230,2100 912,2068 654,2164 158,2104 194,1882 444.667,1764 390.667,1514 74.6667,1422 26.6667,1386 278,1260 296,1126 178,1098 200.5,1039.5 321,1037 220.5,905.5 33.25,888.75 58,818 -12.5,779 -77,640 -84,454 64,376 164,200"/>
+  </object>
+  <object id="126" x="792" y="442">
+   <polygon points="6,232 140,314 216,398 128,480 216,546 148,652 251.333,698 317.333,786.667 200,966 -16,1128 -326,1074 -462.121,995.939 -451.242,869.606 -383.682,776.136 -282.788,591.758 -242,410 -232,296 -120,344 -100,192"/>
+  </object>
+  <object id="131" x="2556" y="765.333">
+   <polygon points="-452,44 -330,-62.6667 -237.667,-136 -154.667,-201.333 222.667,-9.33335 350.666,14 297.333,165.333 128,220 148,345.333 -37.3333,417.333 325.333,573.333 289.333,788 -264,701.333 -496,462.667 -285.333,273.333 -278.667,81.3333"/>
+  </object>
+  <object id="133" x="3285.33" y="1468">
+   <polygon points="-72,-544 142.667,-274.667 -194.667,-134.667 -190.667,62.6667 150.667,168 115,418.667 143.333,665.333 20,814.667 248,1022.67 460,856 532,593.333 784,364 800,160 464,6.6667 617.333,-316 706.667,-592 370.667,-909.333 69.3333,-698.667 -224,-712 -212,-501.333"/>
+  </object>
+  <object id="137" x="1060" y="1778">
+   <polygon points="-344,108 -350,2 -190,-102 72,-326 212,-324 342,-466 564,-532 900,-464 1080,-278 1056,-120 768,-90 768,38 820,226 730,410 516,590 444,544 346,392 142,394 72,474 -124,546 -222,344 -196,168"/>
+  </object>
+  <object id="142" x="5275.76" y="1396.97">
+   <polygon points="-875.758,439.394 -481.819,775.758 -266.667,748.485 -230.303,660.606 -403.03,563.637 -66.6667,281.818 178.788,118.182 219.697,51.5151 60.6065,-75.7576 -27.2728,-248.485 109.09,-381.818 67.2115,-444.788 -95.8789,-551.758 -28.9699,-699.637 1.21203,-880.122 -274,-998.425 -446.894,-887.637 -677.363,-901.092 -669.939,-686.031 -565.545,-664.909 -560.606,-557.576 -445.454,-451.515 -345.455,-409.091 -230.303,-357.576 -293.939,-187.879 -290.909,-81.8181 -127.273,-42.4246 -390.909,66.6671 -875.758,260.607"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="2" name="ObjectPos">
+  <object id="117" x="4096" y="2048">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\06.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="118" x="2048" y="2048">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\05.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="119" x="0" y="2048">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\04.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="120" x="4096" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\03.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="121" x="2048" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\02.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="122" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\01.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="151" x="471.793" y="1241.53">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\10.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="152" x="297.166" y="2205.95">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="153" x="5555.24" y="2199.33">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="Layer" value="Bg"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\17\08.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="154" x="5695" y="1863">
+   <properties>
+    <property name="AddOrder" value="2"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\fight_effectAsset_map_23\fight_effectAsset_map_23.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\fight_effectAsset_map_23\fight_effectAsset_map_23.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="155" x="473" y="2061">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\fight_effectAsset_map_22\fight_effectAsset_map_22.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\fight_effectAsset_map_22\fight_effectAsset_map_22.skel"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="4" name="Sky" width="23" height="23">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+</map>

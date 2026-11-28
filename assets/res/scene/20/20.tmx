@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="4" height="4" tilewidth="512" tileheight="512" infinite="0" nextlayerid="14" nextobjectid="130">
+ <editorsettings>
+  <chunksize width="20" height="16"/>
+  <export target="20.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="1" tileheight="1" tilecount="0" columns="0">
+  <grid orientation="orthogonal" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="1" name="1" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="1.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="2" name="2" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="2.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="3" name="3" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="3.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="4" name="4" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="4.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="5" name="5" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="5.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="6" name="06" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="06.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="7" name="07" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="07.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="8" name="08" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="08.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="9" name="09" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="09.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="10" name="10" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="10.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="11" name="11" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="11.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="12" name="12" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="12.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="13" name="13" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="13.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="14" name="14" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="14.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="15" name="15" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="15.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="16" name="16" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="16.png" width="512" height="512"/>
+ </tileset>
+ <layer id="13" name="Bg" width="4" height="4">
+  <data encoding="base64" compression="zlib">
+   eJxjZKAMAAAAgAAC
+  </data>
+ </layer>
+ <objectgroup id="2" name="Navmesh">
+  <object id="1" x="945" y="849.981">
+   <polygon points="-746.261,232.559 -853.637,209.275 -938.666,264.912 -933.666,828.901 -477.288,870.539 -675.879,1183.06 -164.424,1193.79 -26.2576,939.203 503.061,969.877 1087.82,1001.91 1089.55,135.847 874.976,99.616 670.012,31.4163 505.516,41.18 394.267,1.06185 434.019,-99.0563 509.352,-111.738 537.186,-120.919 572.603,-126.885 592.02,-112.851 615.686,-120.316 608.27,-149.799 647.311,-159.291 680.353,-160.782 683.687,-194.508 524.355,-210.959 447.024,-120.911 211.692,-147.862 266.204,-229.541 94.0705,-249.763 42.425,-227.306 93.2795,-166.35 181.134,-125.393 146.552,-11.5678 -297.606,-19.3788 -361.646,-83.7572 -483.687,-57.1356 -461.767,-5.89238 -533.348,37.6513 -610.989,8.46778 -729.574,117.156 -697.25,159.966"/>
+  </object>
+  <object id="87" x="719.573" y="1129.68">
+   <polygon points="-18.594,48.6316 -19.5726,134.316 133.094,132.579 131.137,46.3158"/>
+  </object>
+  <object id="97" x="826.359" y="965.158">
+   <polygon points="-18.391,49.1842 -19.359,135.842 131.641,134.086 129.705,46.8421"/>
+  </object>
+  <object id="98" x="933" y="809">
+   <polygon points="-18.4722,53.3947 -19.4444,139.947 132.222,138.112 130.278,50.9474"/>
+  </object>
+  <object id="99" x="612.701" y="1295.74">
+   <polygon points="-18.7158,47.5263 -19.7009,131.263 133.966,129.566 131.996,45.2632"/>
+  </object>
+  <object id="100" x="505.915" y="1453.16">
+   <polygon points="-18.9188,49.1842 -19.9145,135.842 135.419,134.086 133.427,46.8421"/>
+  </object>
+  <object id="101" x="1018.21" y="1508.63">
+   <polygon points="-19.203,49.7368 -20.2137,137.368 137.453,135.592 135.432,47.3684"/>
+  </object>
+  <object id="102" x="1098.87" y="1341.05">
+   <polygon points="-18.8782,51.3947 -19.8718,141.947 135.128,140.112 133.141,48.9474"/>
+  </object>
+  <object id="103" x="1177.13" y="1174.47">
+   <polygon points="-19.1218,53.0526 -20.1282,146.526 136.872,144.632 134.859,50.5263"/>
+  </object>
+  <object id="104" x="1338.91" y="857.632">
+   <polygon points="-18.9188,49.7368 -19.9145,137.368 135.419,135.592 133.427,47.3684"/>
+  </object>
+  <object id="105" x="1258.74" y="1017.58">
+   <polygon points="-18.7564,50.8421 -19.7436,140.421 134.256,138.605 132.282,48.4211"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="ObjectPos">
+  <object id="68" name="1" x="926.33" y="945.333">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="98"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue1"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="70" name="3" x="819.33" y="1098.33">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="97"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue3"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="71" name="5" x="712.33" y="1261.33">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="87"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue5"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="72" name="7" x="605.333" y="1424.33">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="99"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue7"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="73" name="9" x="498.667" y="1587.33">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="100"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue9"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="74" name="2" x="1330.67" y="993.34">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="104"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue2"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="75" name="4" x="1250.67" y="1156.34">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="105"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue4"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="76" name="6" x="1170.67" y="1319">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="103"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue6"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="77" name="8" x="1090.67" y="1482">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="102"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue8"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="78" name="10" x="1010" y="1645">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="Obstacle" type="int" value="101"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\02.png"/>
+    <property name="id" value="Statue10"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="106" name="11" x="1323" y="603.333">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="Build" value="GoddessRegistrationView"/>
+    <property name="CustomContainer" value="HotSpringGoddessHomeContainer"/>
+    <property name="TouchRect" value="-100,0,188,185"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\04.png"/>
+    <property name="id" value="nvshengxiang"/>
+    <property name="rank" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="108" name="98" x="1083.67" y="1857.33">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\03.png"/>
+    <property name="id" type="int" value="98"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="109" name="99" x="199" y="1748.33">
+   <properties>
+    <property name="AddOrder" type="int" value="1"/>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="ScaleX" value="-1"/>
+    <property name="ScaleY" value="1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\03.png"/>
+    <property name="id" type="int" value="99"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="110" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\1.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="111" x="512" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\2.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="112" x="1024" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\3.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="113" x="1536" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\4.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="114" x="0" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\5.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="115" x="512" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\06.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="116" x="1024" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="117" x="1536" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\08.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="118" x="0" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\09.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="119" x="512" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\10.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="120" x="1024" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\11.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="121" x="1536" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\12.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="122" x="0" y="1536">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\13.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="123" x="512" y="1536">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\14.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="124" x="1024" y="1536">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\15.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="125" x="1536" y="1536">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\20\16.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="126" name="skyeffect" x="1023" y="1023">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nvshendian\ui_nvshendian.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Bg"/>
+    <property name="Name" value="skyeffect"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nvshendian\ui_nvshendian.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="127" name="skyeffect1" x="1023" y="1023">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nvshendian\ui_nvshendianlazhu.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Bg"/>
+    <property name="Name" value="skyeffect1"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nvshendian\ui_nvshendianlazhu.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="128" name="skyeffect2" x="1023" y="1023">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nvshendian\ui_nvshendianbeihou.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Bg"/>
+    <property name="Name" value="skyeffect2"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nvshendian\ui_nvshendianbeihou.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="129" name="skyeffect3" x="1023" y="1023">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nvshendian\ui_nvshendianquanzhang.atlas"/>
+    <property name="Label" value="stand"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Name" value="skyeffect3"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nvshendian\ui_nvshendianquanzhang.skel"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="12" name="Sky" width="4" height="4">
+  <data encoding="base64" compression="zlib">
+   eJxjZKAMAAAAgAAC
+  </data>
+ </layer>
+</map>

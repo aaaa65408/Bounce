@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="10" height="10" tilewidth="201" tileheight="136" infinite="0" nextlayerid="22" nextobjectid="63">
+ <editorsettings>
+  <export target="0.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="bg" tilewidth="201" tileheight="136" tilecount="100" columns="10">
+  <image source="ptbg.png" width="2011" height="1361"/>
+ </tileset>
+ <tileset firstgid="101" name="flowerbedR" tilewidth="1107" tileheight="299" tilecount="1" columns="1">
+  <image source="diaox2.png" width="1107" height="299"/>
+  <terraintypes>
+   <terrain name="flower2" tile="0"/>
+  </terraintypes>
+ </tileset>
+ <tileset firstgid="102" name="flowerbed" tilewidth="506" tileheight="360" tilecount="1" columns="1">
+  <image source="diaox1.png" trans="ffffff" width="506" height="360"/>
+ </tileset>
+ <layer id="1" name="Bg" width="10" height="10">
+  <data encoding="base64" compression="zlib">
+   eJwNw4c2QgEAANBHIXuvSBq2CCEjK0RmCNnF/3+De8+5TUEQNBsybIutthmx3Q477bLbHnvts98BBx1y2BFHHXPcqBNOGnPKuNMmTJoy7YyzzjnvgosuuWzGFVfNuua6G+bcdMtt8+646577Fjzw0COPPbHoqWeeW/LCS8teee2Nt955b8UHH32y6rMvvlrzzXc//PTLb3+s2/DXP/8BfPYTuw==
+  </data>
+ </layer>
+ <objectgroup id="2" name="Navmesh">
+  <object id="2" x="952" y="618">
+   <polygon points="0,0 -60,36 -140.667,38.6667 -222,-20 -290,-2 -366,-40 -726,34 -782,58 -934,190 -929.334,581.334 -482,638.666 -463.333,702.667 -26.667,719.333 20,648 1030,724.667 1032,332 974,198 766,96 676,170 544,138 467.333,84 314.667,80.6667 253.333,26"/>
+  </object>
+  <object id="3" x="410" y="708">
+   <polygon points="-6,14 -40,54 -22,72 380,104 412,64 406,46"/>
+  </object>
+  <object id="4" x="335" y="812">
+   <polygon points="0,0 -40.6667,46 -27.3333,72.6667 384,102 412,64 414,48"/>
+  </object>
+  <object id="5" x="256" y="932">
+   <polygon points="0,0 -40.6667,44.6667 -28.6667,70 384,102 412,64 414,48"/>
+  </object>
+  <object id="6" x="1156" y="768">
+   <polygon points="0,0 -34,66 396,102 430,42"/>
+  </object>
+  <object id="7" x="1090" y="880">
+   <polygon points="0,0 -34,66 396,102 430,42"/>
+  </object>
+  <object id="8" x="1020" y="988">
+   <polygon points="0,0 -34,66 396,102 430,42"/>
+  </object>
+  <object id="16" x="224" y="759">
+   <polygon points="8.66667,6.33333 37.6667,-21 5,-44.6667 -54,-41 -72,-25 -71,-10 -36.3333,9.66667"/>
+  </object>
+  <object id="17" x="1835" y="871">
+   <polygon points="0,0 -25,25 -15,50 36,56 78,54 94,34 76,13 52,-1"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="8" name="ObjectPos">
+  <object id="9" x="598.909" y="763.515">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.35"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\yizi.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="10" x="526.364" y="865.697">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.35"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\yizi.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="11" x="450.758" y="985.88">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.35"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\yizi.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="12" x="1358.39" y="819.242">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.35"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\yizi.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="13" x="1293.91" y="932.455">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.35"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\yizi.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="14" x="1226.27" y="1040.42">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.35"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\yizi.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="19" x="1871.67" y="898.667">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.2"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\deng.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="20" x="208.667" y="738.667">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0.5,0.2"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\deng.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="57" x="1103.67" y="573.667">
+   <properties>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="Label" value="stand"/>
+    <property name="Name" value="PRIEST"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_hunli_shenfu\ui_hunli_shenfu"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="59" x="1608" y="716">
+   <properties>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_hunli_gangqinshi\ui_hunli_gangqinshi"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="62" x="1456.33" y="1359">
+   <properties>
+    <property name="Layer" value="Left"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\0\diaox2.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="60" x="1021" y="1214.67">
+   <properties>
+    <property name="Label" value="animation"/>
+    <property name="Layer" value="Left"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_hunli_wujian\ui_hunli_wujian"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="10" name="Left" width="10" height="10">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgF9ABpRKoDABGAAGc=
+  </data>
+ </layer>
+</map>

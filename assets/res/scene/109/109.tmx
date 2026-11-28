@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="10" height="12" tilewidth="256" tileheight="128" infinite="0" nextlayerid="6" nextobjectid="28">
+ <editorsettings>
+  <export target="109.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="256" tileheight="128" tilecount="1" columns="1">
+  <image source="block.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="2" name="02" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="02.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="3" name="03" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="03.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="4" name="04" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="04.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="5" name="05" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="05.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="6" name="07" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="07.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="7" name="08" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="08.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="8" name="09" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="09.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="9" name="10" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="10.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="10" name="11" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="11.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="11" name="13" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="13.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="12" name="14" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="14.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="13" name="15" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="15.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="14" name="16" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="16.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="15" name="17" tilewidth="512" tileheight="512" tilecount="1" columns="1">
+  <image source="17.png" width="512" height="512"/>
+ </tileset>
+ <tileset firstgid="16" name="26" tilewidth="192" tileheight="209" tilecount="1" columns="1">
+  <image source="26.png" width="192" height="209"/>
+ </tileset>
+ <tileset firstgid="17" name="27" tilewidth="112" tileheight="104" tilecount="1" columns="1">
+  <image source="27.png" width="112" height="104"/>
+ </tileset>
+ <tileset firstgid="18" name="28" tilewidth="133" tileheight="123" tilecount="1" columns="1">
+  <image source="28.png" width="133" height="123"/>
+ </tileset>
+ <tileset firstgid="19" name="30" tilewidth="405" tileheight="87" tilecount="1" columns="1">
+  <image source="30.png" width="405" height="87"/>
+ </tileset>
+ <layer id="1" name="Bg" width="10" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,2,1,3,1,4,1,5,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,16,
+6,1,7,1,8,1,9,1,10,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+11,1,12,1,13,1,14,1,15,1
+</data>
+ </layer>
+ <objectgroup id="3" name="Navmesh">
+  <object id="16" x="898.34" y="544.638">
+   <polygon points="0,0 1070.5,-3.13011 1450.67,115.315 1398.76,276.248 1634.81,370.869 1649.57,813.828 1327.17,979.723 -334.921,976.593 -888.95,713.664 -885.82,629.151 -632.452,220.303 -546.371,249.873 -429.145,112.182 -149.242,24.9758 -57.975,60.7695"/>
+  </object>
+  <object id="25" x="996" y="1126">
+   <polygon points="-8,-9.33333 233.018,62.2527 601.964,59.586 846.112,-9.73979 870.17,56.3419 607.761,152.563 572.809,140.855 273.147,148.812 247.147,164.812 199.147,152.812 201.147,134.812 -8.85333,68.8123"/>
+  </object>
+  <object id="26" x="1016" y="1026">
+   <polygon points="-17.3333,-21.3333 227.667,-87.3333 570.667,-84.6667 809.333,-18.3333 810,-10.6667 570,-74.6667 228.667,-77.3333 -4,-17.3333"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="ObjectPos">
+  <object id="11" x="2048" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\17.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="12" x="1536" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\16.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="13" x="1024" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\15.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="14" x="512" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\14.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="15" x="0" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\13.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="1" x="2048" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\11.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2" x="1536" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\10.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="3" x="1024" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\09.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="4" x="512" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\08.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="5" x="0" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="6" x="2048" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\05.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="7" x="1536" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\04.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="8" x="1024" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\03.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="9" x="512" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\02.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="10" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\01.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="19" x="768.249" y="494.458">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\27.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="21" x="1191.87" y="153.19">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Bg"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\30.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="20" x="2018.62" y="518.863">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\29.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="18" x="281.71" y="657.322">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\28.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="17" x="2314.15" y="669.879">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\109\26.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="27" x="1403.03" y="930.303">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\fight\animation\effectAsset\fight_effectAsset_map_19\fight_effectAsset_map_19"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="2" name="Sky" width="10" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+</map>

@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="8" height="12" tilewidth="256" tileheight="128" infinite="0" nextlayerid="7" nextobjectid="98">
+ <editorsettings>
+  <export target="3.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="256" tileheight="128" tilecount="1" columns="1">
+  <image source="block.png" width="256" height="128"/>
+ </tileset>
+ <layer id="1" name="Bg" width="8" height="12">
+  <data encoding="csv">
+1,1,1,1,0,0,0,0,
+1,1,1,1,0,0,0,0,
+1,1,1,1,0,0,0,0,
+1,1,1,1,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="2" name="Navmesh">
+  <object id="56" x="142.667" y="373.333">
+   <polygon points="121.333,112.667 175,84.3333 245,116.667 172.011,154.601"/>
+  </object>
+  <object id="57" x="31.5161" y="892.028">
+   <polygon points="71.3929,-386.831 106.651,-544.33 339.146,-551.126 505.679,-457.695 691.046,-553.356 844.413,-617.018 877.148,-598.34 964.98,-643.397 1037.48,-591.121 1127.81,-651.903 1393.81,-805.466 1589.72,-809.9 1057.78,-496.437 1618.71,-227.25 1820.26,-194.102 1938.44,-74.0008 1937.36,207.148 1623.46,164.629 1257.75,242.439 1259.89,512.446 1154.06,516.343 1054.22,442.24 814.552,460.034 727.213,559.621 294.536,512.796 91.7639,236.587 100.468,95.1597 265.643,95.553 277.486,35.9461 115.171,-18.2675 74.5784,-89.122"/>
+  </object>
+  <object id="79" x="584" y="1220">
+   <polygon points="-178,-34 44,-98 104,6 -48,40"/>
+  </object>
+  <object id="82" x="787.879" y="524.242">
+   <polygon points="-38,-90 -561.212,199.606 -33.7879,488.939 489.212,198.182"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="ObjectPos">
+  <object id="61" x="1536" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back12.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="62" x="1024" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back11.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="63" x="512" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back10.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="64" x="0" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back09.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="65" x="1536" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back08.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="66" x="1024" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="6" x="512" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back06.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="50" x="0" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back05.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="51" x="1536" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back04.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="52" x="1024" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back03.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="53" x="512" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back02.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="54" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\back01.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="74" name="xiangzi2" x="1757" y="567">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\3\07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="77" name="wj_xz" x="156" y="948">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="ScaleX" type="int" value="-1"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\ui_nc_wj1.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="78" name="wj_wj3" x="562" y="1208">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\ui_nc_wj3.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="80" name="wj_wj4" x="998" y="1408">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\ui_nc_wj4.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="94" name="wj_wj5" x="1648" y="1284">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\ui_nc_wj5.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="87" name="wj_ht1" x="1353" y="436">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\hudie1.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="89" name="wj_ht2" x="1654" y="138">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\hudie2.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="90" name="wj_ht3" x="1239" y="107">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\hudie3.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="91" name="wj_ht4" x="64" y="414">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\hudie4.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="92" name="wj_ht5" x="19" y="945">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\hudie5.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="93" name="wj_ht6" x="125" y="1273">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_nc_wj\ui_nc_wj.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_nc_wj\hudie6.skel"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="6" name="Sky" width="8" height="12">
+  <data encoding="csv">
+1,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0
+</data>
+ </layer>
+</map>

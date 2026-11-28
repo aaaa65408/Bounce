@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.4" tiledversion="1.4.3" orientation="orthogonal" renderorder="right-down" width="10" height="10" tilewidth="201" tileheight="136" infinite="0" nextlayerid="13" nextobjectid="70">
+ <editorsettings>
+  <export target="7.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="block" tilewidth="201" tileheight="136" tilecount="1" columns="1">
+  <image source="block.png" width="201" height="136"/>
+ </tileset>
+ <layer id="1" name="Bg" width="10" height="10">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <objectgroup id="2" name="Navmesh" locked="1">
+  <object id="57" x="1000" y="370">
+   <polygon points="-115,119 -198.509,-8.13483 -526.917,0.333333 -723.75,181.25 -973,211 -931.667,565 -741.333,548 -635.667,607 -663,782.333 -809.333,810.667 -814,872.667 -638,874 -638,936 353.333,929.333 442,788 740.667,724.667 825.333,534.667 970.333,490.667 971.5,354.167 865.669,267.35 696,71.3333 744.333,38.6667 603.333,30.3333 528.167,-21.1667 287,122"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="ObjectPos" locked="1">
+  <object id="28" name="1" x="0" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\01.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="29" name="2" x="512" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\02.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="30" name="3" x="1024" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\03.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="31" name="4" x="1536" y="0">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\04.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="32" name="5" x="0" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\05.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="33" name="6" x="512" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\06.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="34" name="7" x="1024" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\07.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="35" name="8" x="1536" y="512">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\08.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="36" name="9" x="0" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\09.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="37" name="10" x="512" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\10.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="38" name="11" x="1024" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\11.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="40" name="12" x="1536" y="1024">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\12.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="58" name="carpet" x="847.667" y="489">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\things\01.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="59" name="cermonial_platform" x="982" y="294">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\things\02.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="65" name="burn_incense" x="1146.67" y="307.75">
+   <properties>
+    <property name="Anchor" value="0.5,0.5"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_jb_effect\ui_jb_effect.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_jb_effect\effect1.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="64" name="flag_right" x="1367" y="430">
+   <properties>
+    <property name="Anchor" value="0.5,0.5"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_jb_effect\ui_jb_effect.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_jb_effect\effect3.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="63" name="flag_left" x="918" y="396">
+   <properties>
+    <property name="Anchor" value="0.5,0.5"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_jb_effect\ui_jb_effect.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_jb_effect\effect3.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="66" name="effect_floating_petal" x="0" y="1359">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_jb_effect\ui_jb_effect.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_jb_effect\effect2.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="48" name="sky_13" x="0" y="539">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\13.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="49" name="sky_14" x="0" y="818">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\14.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="50" name="sky_15" x="0" y="982">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\15.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="51" name="sky_16" x="745" y="1152">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\16.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="52" name="sky_17" x="1054" y="1150">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\17.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="53" name="sky_18" x="1486" y="978">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\18.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="54" name="sky_19" x="1864" y="757">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\19.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="55" name="sky_20" x="1806" y="511">
+   <properties>
+    <property name="Anchor" value="0,1"/>
+    <property name="Layer" value="Sky"/>
+    <property name="Type" value="Image"/>
+    <property name="Url" value="res\scene\7\20.png"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="67" name="effect_fog" x="0" y="1359">
+   <properties>
+    <property name="Anchor" value="0,0"/>
+    <property name="AtlasUrl" value="res\ui\effect\ui_jb_effect\ui_jb_effect.atlas"/>
+    <property name="Label" value="animation"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_jb_effect\effect5.skel"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="62" name="elders" x="920" y="480">
+   <properties>
+    <property name="Anchor" value="0.5,0"/>
+    <property name="Label" value="stand"/>
+    <property name="Name" value="PRIEST"/>
+    <property name="Type" value="Spine"/>
+    <property name="Url" value="res\ui\effect\ui_jb_npc\ui_jb_npc1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="68" name="role_pos_right" x="1164" y="555">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="id" value="ROLE_POS_R"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="69" name="role_pos_left" x="1014" y="539.5">
+   <properties>
+    <property name="AddOrder" value="1"/>
+    <property name="id" value="ROLE_POS_L"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="10" name="Sky" width="10" height="10">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+</map>
